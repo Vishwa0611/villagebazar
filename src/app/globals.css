@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+html { -webkit-text-size-adjust: 100%; }
+body { font-family: ui-sans-serif, system-ui, "Noto Sans", "Noto Sans Devanagari", Roboto, sans-serif; line-height: 1.5; }
+button, a, select, input { -webkit-tap-highlight-color: transparent; }
+button:not(:disabled) { cursor: pointer; }
+:focus-visible { outline: 3px solid #10b981; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }
